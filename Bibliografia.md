@@ -1,1 +1,1 @@
-1. https://valor-software.com/ng2-charts/
+1. Graficas: https://valor-software.com/ng2-charts/
