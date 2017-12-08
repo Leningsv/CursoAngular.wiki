@@ -1,4 +1,4 @@
-### Peticion con heder
+### Peticion con header
 
 	  actualizarSolicitudProductoSeccionInformacionCobro(informacionCobro: InformacionCobroModel, idSolicitudProducto: number, token: string, webApiToken) {
 		const headers = new Headers({
