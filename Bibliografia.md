@@ -5,3 +5,7 @@
 1. Template de componentes: https://material.angular.io/
 
 1. Block UI: https://github.com/kuuurt13/ng-block-ui
+
+1. Toaster: https://www.npmjs.com/package/ng2-toastr
+
+1. Service Worker: https://angular.io/api/service-worker, https://medium.com/codingthesmartway-com-blog/angular-5-service-worker-b722e571e306
