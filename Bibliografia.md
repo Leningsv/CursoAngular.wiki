@@ -13,3 +13,5 @@
 1. Angular CLI: https://github.com/angular/angular-cli
 
 1. Instalacion Bootstrap AngularCLI: https://www.udemy.com/angular-2-fernando-herrera/learn/v4/t/lecture/6424656?start=0
+
+1. Metodos paralelos: https://coryrylan.com/blog/angular-multiple-http-requests-with-rxjs
