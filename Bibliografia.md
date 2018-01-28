@@ -20,4 +20,4 @@
 
 1. JWT Angular: https://github.com/auth0/angular2-jwt
 
-1. FontAwesome 5: npm i --save @fortawesome/fontawesome
+1. FontAwesome 5: https://github.com/angular/angular-cli/wiki/stories-include-font-awesome
