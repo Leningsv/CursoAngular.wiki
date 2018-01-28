@@ -19,3 +19,5 @@
 1. finaly observables: https://stackoverflow.com/questions/43876283/why-does-finally-not-work-after-catching-on-an-observable-in-angular-2
 
 1. JWT Angular: https://github.com/auth0/angular2-jwt
+
+1. FontAwesome 5: npm i --save @fortawesome/fontawesome
