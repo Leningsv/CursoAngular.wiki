@@ -30,9 +30,10 @@
 		}
 	}
 
-### forkJoin Observables Paralelos
+### forkJoin Observables Paralelos Y eventos Finales
 
          import { forkJoin } from 'rxjs/observable/forkJoin';
+         import 'rxjs/add/operator/finally';
 
 	 cargarCatalogos(): Observable<void> {
 		return new Observable(observer => {
