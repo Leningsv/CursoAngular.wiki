@@ -65,3 +65,22 @@
 		  });
 		});
 	  }
+
+### Guards
+
+    @Injectable()
+    export class AuthGuardService implements CanActivate {
+      private usuario: UsuarioModel;
+      constructor(  ) { }
+      canActivate(route: ActivatedRouteSnapshot, state: RouterStateSnapshot) {
+        // Validacion del Login
+        if (sessionStorage.getItem('Usuario')) {
+          this.usuario = JSON.parse(sessionStorage.getItem('Usuario'));
+          if (this.usuario.EstadoLogin) {
+            return true;
+          }
+        }
+        console.error('Blokeado por el GUARD');
+        return false;
+      }
+    }
