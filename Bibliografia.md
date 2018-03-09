@@ -23,3 +23,5 @@
 1. FontAwesome 5: https://www.npmjs.com/package/@fortawesome/fontawesome
 
 1. Angular Firebase2: https://github.com/angular/angularfire2
+
+1. Git Lab: https://gitlab.com/
