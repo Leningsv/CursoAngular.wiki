@@ -27,3 +27,5 @@
 1. Git Lab: https://gitlab.com/
 
 1. Notificaciones y Alertas: https://github.com/MohammadYounes/AlertifyJS
+
+1. Paginacion: https://github.com/michaelbromley/ngx-pagination#demo
