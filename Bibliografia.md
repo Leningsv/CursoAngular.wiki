@@ -29,3 +29,5 @@
 1. Notificaciones y Alertas: https://github.com/MohammadYounes/AlertifyJS
 
 1. Paginacion: https://github.com/michaelbromley/ngx-pagination#demo
+
+1. Documentacion Api Youtube: https://developers.google.com/youtube/v3/docs/
