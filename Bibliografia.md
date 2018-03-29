@@ -31,3 +31,5 @@
 1. Paginacion: https://github.com/michaelbromley/ngx-pagination#demo
 
 1. Documentacion Api Youtube: https://developers.google.com/youtube/v3/docs/
+
+1. ngBootstrap: https://ng-bootstrap.github.io/
