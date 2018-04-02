@@ -33,3 +33,5 @@
 1. Documentacion Api Youtube: https://developers.google.com/youtube/v3/docs/
 
 1. ngBootstrap: https://ng-bootstrap.github.io/
+
+1. stepper bootstrap: https://www.npmjs.com/package/ngx-stepper
