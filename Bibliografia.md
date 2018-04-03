@@ -35,3 +35,5 @@
 1. ngBootstrap: https://ng-bootstrap.github.io/
 
 1. stepper bootstrap: https://www.npmjs.com/package/ngx-stepper
+
+1. Operadores RxJS: https://angularfirebase.com/lessons/rxjs-quickstart-with-20-examples/#16-ForkJoin-Merge-wait-for-completion-emit-last-values-together
