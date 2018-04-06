@@ -1,3 +1,8 @@
+### Acceso a atributos html
+
+    [attr.nombre-atributo]="value"
+
+
 ### Peticion con header
 
 	  actualizarSolicitudProductoSeccionInformacionCobro(informacionCobro: InformacionCobroModel, idSolicitudProducto: number, token: string, webApiToken) {
