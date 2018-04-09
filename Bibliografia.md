@@ -39,3 +39,5 @@
 1. Operadores RxJS: https://angularfirebase.com/lessons/rxjs-quickstart-with-20-examples/#16-ForkJoin-Merge-wait-for-completion-emit-last-values-together
 
 1. Error BrowserList Boostrap ng build --prod: https://stackoverflow.com/questions/48034051/bootstrap-4-beta-3-throws-error-with-angular-cli/48200514#48200514
+
+1. Adicion Iconos MaterialDesigne: https://materialdesignicons.com/getting-started
