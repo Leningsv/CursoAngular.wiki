@@ -1,3 +1,5 @@
+1. Notificacion y alertas, toaster: http://alertifyjs.com/
+
 1. Graficas: https://valor-software.com/ng2-charts/
 
 1. Manejo de Errores Globales: https://angular.io/api/core/ErrorHandler
