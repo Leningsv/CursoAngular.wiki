@@ -43,3 +43,5 @@
 1. Error BrowserList Boostrap ng build --prod: https://stackoverflow.com/questions/48034051/bootstrap-4-beta-3-throws-error-with-angular-cli/48200514#48200514
 
 1. Adicion Iconos MaterialDesigne: https://materialdesignicons.com/getting-started
+
+1. Adicion Jquery Types: https://stackoverflow.com/questions/41989621/cannot-find-type-definition-file-for-jquery
