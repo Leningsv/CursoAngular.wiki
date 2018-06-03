@@ -45,3 +45,5 @@
 1. Adicion Iconos MaterialDesigne: https://materialdesignicons.com/getting-started
 
 1. Adicion Jquery Types: https://stackoverflow.com/questions/41989621/cannot-find-type-definition-file-for-jquery
+
+1. SAss regeneracion: https://github.com/sass/node-sass/issues/1579#issuecomment-227661284
