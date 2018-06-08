@@ -49,3 +49,5 @@
 1. SAss regeneracion: https://github.com/sass/node-sass/issues/1579#issuecomment-227661284
 
 1. WebCam: https://github.com/basst314/ngx-webcam
+
+1. Impresion Pdf: https://www.npmjs.com/package/essence-ng2-print
