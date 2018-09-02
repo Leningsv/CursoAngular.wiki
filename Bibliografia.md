@@ -1,3 +1,5 @@
+1. FontAwesome: https://github.com/FortAwesome/angular-fontawesome
+
 1. Notificacion y alertas, toaster: http://alertifyjs.com/
 
 1. Graficas: https://valor-software.com/ng2-charts/
@@ -21,8 +23,6 @@
 1. finaly observables: https://stackoverflow.com/questions/43876283/why-does-finally-not-work-after-catching-on-an-observable-in-angular-2
 
 1. JWT Angular: https://github.com/auth0/angular2-jwt
-
-1. FontAwesome 5: https://www.npmjs.com/package/@fortawesome/fontawesome
 
 1. Angular Firebase2: https://github.com/angular/angularfire2
 
