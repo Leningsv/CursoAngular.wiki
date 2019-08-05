@@ -1,3 +1,5 @@
+1. Alertas: https://sweetalert2.github.io/
+
 1. FontAwesome: https://github.com/FortAwesome/angular-fontawesome
 
 1. Notificacion y alertas, toaster: http://alertifyjs.com/
