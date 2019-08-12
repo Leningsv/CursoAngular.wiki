@@ -1,4 +1,4 @@
-1.Angular Universal fix errores LocalStorage y document: https://blog.khophi.co/localstorage-undefined-angular-server-side-rendering/
+1. Angular Universal fix errores LocalStorage y document: https://blog.khophi.co/localstorage-undefined-angular-server-side-rendering/
 
 1. Alertas: https://sweetalert2.github.io/
 
